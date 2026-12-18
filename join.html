@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KNUST Student Gaming Network - Join Squad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">KNUST Gaming Network</a>
+      <button id="menu-btn" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="join.html" class="active">Join Squad</a></li>
+        <li><button id="theme-btn">Light Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Register Your Gamertag</h1>
+      <form id="join-form" novalidate>
+        <label for="gamertag">Gamertag / Nickname</label>
+        <input type="text" id="gamertag" name="gamertag" required>
+
+        <label for="email">Student Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="game">Main Game & Platform</label>
+        <textarea id="game" name="game" rows="3" placeholder="e.g., EA FC 26 (PS5), CODM (Mobile)" required></textarea>
+
+        <button type="submit">Join Network</button>
+        <p id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KNUST Student Gaming Network</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
